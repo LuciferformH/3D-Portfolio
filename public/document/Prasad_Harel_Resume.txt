@@ -1,0 +1,11 @@
+Prasad Harel - Resume
+
+This is a placeholder for your resume PDF.
+
+Please replace this file with your actual resume at:
+public/document/Prasad_Harel_Resume.pdf
+
+Contact: prasadharel77@gmail.com
+Phone: +91 8421604151
+GitHub: https://github.com/LuciferformH
+LinkedIn: https://www.linkedin.com/in/prasad-harel
